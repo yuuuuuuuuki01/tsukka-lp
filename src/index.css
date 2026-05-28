@@ -1,0 +1,29 @@
+:root {
+  --ai:        #0e1520;
+  --ai-mid:    #1a2744;
+  --ai-light:  #2a3d60;
+  --shiro:     #f5f0e8;
+  --shiro-dim: rgba(245,240,232,0.7);
+  --kin:       #c8a96e;
+  --kin-bright:#e8d4a0;
+  --kin-dim:   rgba(200,169,110,0.3);
+  --kiri:      #8fa8c8;
+  --kiri-dim:  rgba(143,168,200,0.15);
+  --radius:    12px;
+  --max-w:     960px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font-size: 16px; scroll-behavior: smooth; }
+
+body {
+  background: var(--ai);
+  color: var(--shiro);
+  font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.8;
+}
+
+a { color: var(--kin); text-decoration: none; }
+a:hover { color: var(--kin-bright); }
